@@ -26,8 +26,11 @@ pub mod governance;
 #[cfg(feature = "stake")]
 pub mod stake;
 
+// FIXME: re-enable when `mpl-token-metadata` is updated for Solana 3.0
+// #[cfg(feature = "metadata")]
+// pub mod metadata;
 #[cfg(feature = "metadata")]
-pub mod metadata;
+compile_error!("`metadata` is not currently supported");
 
 #[cfg(feature = "memo")]
 pub mod memo;
